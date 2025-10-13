@@ -1,3 +1,5 @@
+> The code from this repository has been integrated to the [frontend-platform monorepo](https://github.com/cyberrangecz/frontend-platform), where development and maintenance continue.
+
 # Adaptive Model Simulator
 
 This project is a simulator for adaptive training runs. It allows to predict the behavior of a training run, based on relevant factors. Secondly, it contains visualizations for the training runs and the task difficulties generated.
